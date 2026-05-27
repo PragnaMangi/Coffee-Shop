@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Order Coffee - Coffee House
+  </title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar">
+
+  <div class="logo">
+    Coffee House
+  </div>
+
+  <ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="about.html">About</a></li>
+
+    <li><a href="menu.html">Menu</a></li>
+
+    <li><a href="order.html">Order</a></li>
+
+    <li><a href="contact.html">Contact</a></li>
+
+  </ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+
+    <h1>
+      Order Premium Coffee Online
+    </h1>
+
+    <p>
+      Fresh handcrafted coffee delivered quickly to your doorstep.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- Main Order Section -->
+
+<section class="professional-order-section">
+
+  <div class="order-container">
+
+    <!-- Left Side -->
+
+    <div class="order-left">
+
+      <h2>
+        Place Your Coffee Order
+      </h2>
+
+      <p>
+        Enjoy premium café experience at home.
+        Choose your favorite handcrafted coffee
+        and order easily.
+      </p>
+
+      <img
+        src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop"
+        alt="Coffee"
+      >
+
+    </div>
+
+    <!-- Right Side Form -->
+
+    <div class="order-right">
+
+      <form
+  action="success.html"
+  class="professional-form"
+>
+
+        <!-- Full Name -->
+
+        <div class="input-box">
+
+          <label>
+            Full Name
+          </label>
+
+          <div class="input-field">
+
+            <i class="fa-solid fa-user"></i>
+
+            <input
+              type="text"
+              placeholder="Enter Your Full Name"
+              required
+            >
+
+          </div>
+
+        </div>
+
+        <!-- Email -->
+
+        <div class="input-box">
+
+          <label>
+            Email Address
+          </label>
+
+          <div class="input-field">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <input
+              type="email"
+              placeholder="Enter Your Email"
+              required
+            >
+
+          </div>
+
+        </div>
+
+        <!-- Phone -->
+
+        <div class="input-box">
+
+          <label>
+            Phone Number
+          </label>
+
+          <div class="input-field">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <input
+              type="tel"
+              placeholder="Enter Phone Number"
+              required
+            >
+
+          </div>
+
+        </div>
+
+        <!-- Coffee Selection -->
+
+        <div class="input-box">
+
+          <label>
+            Select Coffee
+          </label>
+
+          <div class="input-field">
+
+            <i class="fa-solid fa-mug-hot"></i>
+
+            <select required>
+
+              <option value="">
+                Choose Your Coffee
+              </option>
+
+              <option>
+                Espresso - ₹180
+              </option>
+
+              <option>
+                Cappuccino - ₹260
+              </option>
+
+              <option>
+                Café Latte - ₹270
+              </option>
+
+              <option>
+                Caffè Mocha - ₹290
+              </option>
+
+              <option>
+                Americano - ₹240
+              </option>
+
+              <option>
+                Cold Coffee - ₹220
+              </option>
+
+              <option>
+                Caramel Macchiato - ₹320
+              </option>
+
+              <option>
+                Java Chip Frappuccino - ₹350
+              </option>
+
+            </select>
+
+          </div>
+
+        </div>
+
+        <!-- Quantity -->
+
+        <div class="input-box">
+
+          <label>
+            Quantity
+          </label>
+
+          <div class="input-field">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <input
+              type="number"
+              placeholder="Enter Quantity"
+              min="1"
+              required
+            >
+
+          </div>
+
+        </div>
+
+        <!-- Address -->
+
+        <div class="input-box">
+
+          <label>
+            Delivery Address
+          </label>
+
+          <div class="textarea-field">
+
+            <textarea
+              rows="5"
+              placeholder="Enter Complete Address"
+              required
+            ></textarea>
+
+          </div>
+
+        </div>
+
+        <!-- Payment Method -->
+
+        <div class="input-box">
+
+          <label>
+            Payment Method
+          </label>
+
+          <div class="input-field">
+
+            <i class="fa-solid fa-credit-card"></i>
+
+            <select required>
+
+              <option value="">
+                Select Payment Method
+              </option>
+
+              <option>
+                UPI Payment
+              </option>
+
+              <option>
+                Cash On Delivery
+              </option>
+
+              <option>
+                Credit / Debit Card
+              </option>
+
+            </select>
+
+          </div>
+
+        </div>
+
+        <!-- Submit Button -->
+
+        <button
+  type="submit"
+  class="professional-btn"
+>
+  Place Order Now
+</button>
+
+<!-- Success Message -->
+
+<div
+  id="successMessage"
+  class="success-message"
+>
+
+  <i class="fa-solid fa-circle-check"></i>
+
+  <h3>
+    Order Placed Successfully!
+  </h3>
+
+  <p>
+    Your coffee is being prepared ☕
+  </p>
+
+  <!-- Order Tracking -->
+
+  <div class="tracking-box">
+
+    <div class="tracking-step active">
+      Order Confirmed
+    </div>
+
+    <div class="tracking-step">
+      Preparing Coffee
+    </div>
+
+    <div class="tracking-step">
+      Out For Delivery
+    </div>
+
+    <div class="tracking-step">
+      Delivered
+    </div>
+
+  </div>
+
+</div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Extra Features -->
+
+<section class="order-features">
+
+  <div class="feature-box">
+
+    <i class="fa-solid fa-truck-fast"></i>
+
+    <h3>
+      Fast Delivery
+    </h3>
+
+    <p>
+      Get your coffee delivered within minutes.
+    </p>
+
+  </div>
+
+  <div class="feature-box">
+
+    <i class="fa-solid fa-shield-heart"></i>
+
+    <h3>
+      Safe Packaging
+    </h3>
+
+    <p>
+      Hygienic and secure packaging for every order.
+    </p>
+
+  </div>
+
+  <div class="feature-box">
+
+    <i class="fa-solid fa-mug-hot"></i>
+
+    <h3>
+      Premium Quality
+    </h3>
+
+    <p>
+      Freshly brewed handcrafted coffee with rich taste.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+  <p>
+    © 2026 Coffee House | All Rights Reserved
+  </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

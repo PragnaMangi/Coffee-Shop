@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Order Success - Coffee House
+  </title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+</head>
+
+<body>
+
+<!-- Success Section -->
+
+<section class="success-page">
+
+  <div class="success-container">
+
+    <i class="fa-solid fa-circle-check"></i>
+
+    <h1>
+      Order Placed Successfully!
+    </h1>
+
+    <p>
+      Your coffee order has been confirmed
+      and is now being prepared ☕
+    </p>
+
+    <!-- Tracking -->
+
+    <div class="tracking-container">
+
+      <div class="track active">
+        Order Confirmed
+      </div>
+
+      <div class="track">
+        Preparing Coffee
+      </div>
+
+      <div class="track">
+        Out For Delivery
+      </div>
+
+      <div class="track">
+        Delivered
+      </div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="success-buttons">
+
+      <a
+        href="menu.html"
+        class="btn"
+      >
+        Order More
+      </a>
+
+      <a
+        href="index.html"
+        class="btn"
+      >
+        Back To Home
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+
+  // Tracking Animation
+
+  const steps =
+    document.querySelectorAll(".track");
+
+  let current = 0;
+
+  setInterval(() => {
+
+    if(current < steps.length){
+
+      steps[current]
+      .classList.add("active");
+
+      current++;
+
+    }
+
+  }, 2000);
+
+</script>
+
+</body>
+</html>
